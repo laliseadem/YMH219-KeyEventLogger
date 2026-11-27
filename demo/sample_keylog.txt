@@ -1,0 +1,29 @@
+﻿==========================================================================
+YMH 219 - EĞİTSEL KEY EVENT LOGGER KAYIT RAPORU
+Oluşturulma Tarihi : 2026-11-27 00:37:03
+Toplam Olay Sayısı : 23
+==========================================================================
+
+[2026-11-27 00:35:36.381] | KeyDown | Tuş: H               | Modifikatör: Yok
+[2026-11-27 00:35:36.520] | KeyUp   | Tuş: H               | Modifikatör: Yok
+[2026-11-27 00:35:36.636] | KeyDown | Tuş: E               | Modifikatör: Yok
+[2026-11-27 00:35:36.819] | KeyUp   | Tuş: E               | Modifikatör: Yok
+[2026-11-27 00:35:36.899] | KeyDown | Tuş: L               | Modifikatör: Yok
+[2026-11-27 00:35:36.957] | KeyUp   | Tuş: L               | Modifikatör: Yok
+[2026-11-27 00:35:37.049] | KeyDown | Tuş: L               | Modifikatör: Yok
+[2026-11-27 00:35:37.130] | KeyUp   | Tuş: L               | Modifikatör: Yok
+[2026-11-27 00:35:37.252] | KeyDown | Tuş: O               | Modifikatör: Yok
+[2026-11-27 00:35:37.332] | KeyUp   | Tuş: O               | Modifikatör: Yok
+[2026-11-27 00:35:38.224] | KeyDown | Tuş: Space           | Modifikatör: Yok
+[2026-11-27 00:35:38.345] | KeyUp   | Tuş: Space           | Modifikatör: Yok
+[2026-11-27 00:35:40.135] | KeyDown | Tuş: W               | Modifikatör: Yok
+[2026-11-27 00:35:40.320] | KeyUp   | Tuş: W               | Modifikatör: Yok
+[2026-11-27 00:35:40.399] | KeyDown | Tuş: O               | Modifikatör: Yok
+[2026-11-27 00:35:40.525] | KeyUp   | Tuş: O               | Modifikatör: Yok
+[2026-11-27 00:35:40.798] | KeyDown | Tuş: R               | Modifikatör: Yok
+[2026-11-27 00:35:40.884] | KeyUp   | Tuş: R               | Modifikatör: Yok
+[2026-11-27 00:35:41.231] | KeyDown | Tuş: L               | Modifikatör: Yok
+[2026-11-27 00:35:41.363] | KeyUp   | Tuş: L               | Modifikatör: Yok
+[2026-11-27 00:35:41.455] | KeyDown | Tuş: D               | Modifikatör: Yok
+[2026-11-27 00:35:41.591] | KeyUp   | Tuş: D               | Modifikatör: Yok
+[2026-11-27 00:35:47.009] | KeyUp   | Tuş: PrintScreen     | Modifikatör: Yok
