@@ -15,5 +15,18 @@ Bu proje, **YMH 219 Nesne Tabanlı Programlama** dersi kapsamında geliştirilmi
 1. Bilgisayarınızda **.NET 10.0 SDK** yüklü olduğundan emin olun.
 2. Depoyu klonlayın:
    ```bash
-   git clone [https://github.com/](https://github.com/)<kullanici-adiniz>/YMH219-KeyEventLogger.git
+   git clone [https://github.com/](https://github.com/)<laliseadem>/YMH219-KeyEventLogger.git
    cd YMH219-KeyEventLogger
+
+
+   ## Ekran Görüntüleri ve Örnek Çıktı
+
+### 1. Uygulama Arayüzü ve Canlı Tuş Yakalama
+![Kayıt Aktif Ekran Görüntüsü](demo/screenshot1.png)
+
+### 2. Kayıt Durduruldu ve İstatistik Görünümü
+![Kayıt Durduruldu Ekran Görüntüsü](demo/screenshot2.png)
+
+### Örnek Kayıt Dosyası (.TXT)
+Uygulama tarafından dışa aktarılan örnek log dosyasını incelemek için:
+- 📄 [Örnek KeyLog Çıktısını Görüntüle (sample_keylog.txt)](demo/sample_keylog.txt)
