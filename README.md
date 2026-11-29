@@ -30,3 +30,7 @@ Bu proje, **YMH 219 Nesne Tabanlı Programlama** dersi kapsamında geliştirilmi
 ### Örnek Kayıt Dosyası (.TXT)
 Uygulama tarafından dışa aktarılan örnek log dosyasını incelemek için:
 - 📄 [Örnek KeyLog Çıktısını Görüntüle (sample_keylog.txt)](demo/sample_keylog.txt)
+
+## Öğrenci
+**Ad Soyad:** _Lalise Adem Wado_  
+**Öğrenci No:** _240541610_
